@@ -50,16 +50,13 @@ streamlit run app.py
 * Root Mean Squared Error (RMSE): 11.14%
 
 ## Project Structure
-\`\`\`text
-├── data/                       # Raw and cleaned datasets
-├── notebooks/                  # Jupyter Notebook with full EDA & Training
+
+├── output/                       # Raw and cleaned datasets
+├── ecommerceproducts/                  # Jupyter Notebook with full EDA & Training
 ├── flipkart_discount_predictor.pkl # Serialized XGBoost Model
 ├── model_columns.pkl           # Feature matrix columns
 ├── app.py                      # Streamlit Web Application
 ├── app.png                     # Interface screenshot
 └── README.md                   # Project Documentation
-\`\`\`
 
----
-**Developed by [O Teu Nome]**
-Data Scientist specialized in E-commerce Analytics.
+
